@@ -1,0 +1,24 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PHP
+*.log
+
+# Database
+*.sql.bak
+
+# Environment
+.env
+.env.local
+
+# Node (se usiamo npm in futuro)
+node_modules/
+package-lock.json
